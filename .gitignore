@@ -1,0 +1,52 @@
+# WhatsApp Web.js session/cache
+.wwebjs_cache/
+.wwebjs_auth/
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# VSCode
+.vscode/
+
+# Build output
+backend/dist/
+backend/build/
+backend/*.tsbuildinfo
+backend/*.log
+backend/*.sqlite3
+backend/*.db
+backend/.local-chromium/
+
+# TypeScript
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+python_service/venv/
+python_service/__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+coverage/
+backend/coverage/
+
+# Others
+*.log
+*.sqlite3
+*.db
+
+# Ignore pipenv/venv
+venv/
+Pipfile.lock
